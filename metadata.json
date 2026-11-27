@@ -1,0 +1,8 @@
+{
+  "name": "Star SB20 Toolpath Studio",
+  "description": "Offline native Android 2D CNC G-Code simulator, analyzer, and toolpath studio for STAR SB-20R type G (FANUC Series 0i-TD).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
